@@ -167,7 +167,7 @@ public class WorldRender {
             int topC, botC;
             if (states && player.hasStatusEffect(StatusEffects.WITHER)) { topC = 0x5A5A5A; botC = 0x1E1E1E; }
             else if (states && player.hasStatusEffect(StatusEffects.POISON)) { topC = 0xBEC83C; botC = 0x788C14; }
-            else if (states && player.isFreezing()) { topC = 0xAAE1FF; botC = 0x5AAAEB; }
+            else if (states && player.getFrozenTicks() > 0 { topC = 0xAAE1FF; botC = 0x5AAAEB; }
             else if (dyn) {
                 float hue = pct * 0.33f;
                 topC = MathHelper.hsvToRgb(hue, 0.55f, 1.0f);
